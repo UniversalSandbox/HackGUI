@@ -1,0 +1,4 @@
+geocoder>=1.38.1
+PyQt6>=6.6.0
+numpy>=1.26.0
+# Note: Requires system-level tools: gcc, git, curl, and hackrf_transfer (libhackrf)

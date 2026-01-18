@@ -1,0 +1,11 @@
+PyQt6>=6.6.0
+pyqtgraph>=0.13.3
+numpy>=1.26.0
+scipy>=1.11.0
+sounddevice>=0.4.6
+geocoder>=1.38.1
+# For HackRF, we might need to rely on system libraries or specific bindings.
+# 'hackrf' package on PyPI is often a placeholder or old.
+# We will assume the user has libhackrf installed and we might use ctypes or a specific wrapper.
+# For now, we'll try to use a common wrapper if available, or just keep it open.
+# We'll add 'pylibhackrf' if it exists or use ctypes in our driver.
