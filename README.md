@@ -7,7 +7,7 @@ HackGUI is a comprehensive graphical user interface for the HackRF One, designed
 - **Dashboard**: Monitor HackRF device status and connection.
 - **Spectrum**: Real-time FFT and waterfall display of the RF spectrum.
 - **Radio**: Listen to AM and FM radio stations.
-- **ADS-B Tracking**: Track aircraft in real-time using ADS-B signals.
+- **ADS-B Tracking**: Track aircraft in real-time using ADS-B signals (Pro-Tip clicking on the aircraft on the radar brings up additional details).
 - **Record & Replay**: Capture RF signals to files and replay them later.
 - **GPS Spoofing**: Generate and transmit GPS signals for testing and research (requires `gps-sdr-sim`).
 
